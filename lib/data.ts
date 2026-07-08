@@ -103,3 +103,4 @@ export const incidents: Incident[] = [
 
 export const locations = [...new Set(incidents.map(i => i.location))];
 export const statuses = [...new Set(incidents.map(i => i.status))];
+// recheck this
